@@ -3,9 +3,10 @@
 > **Borrow what you need. Lend what you don't.**
 
 **Live App:** https://lendloop-indol.vercel.app  
-**Demo Video (27s):** 
+**Demo Video (41s):** 
 
-https://github.com/user-attachments/assets/18a31b0e-67ef-41f5-b0fc-80c75ee99fe7
+https://github.com/user-attachments/assets/0207617e-b7f1-45eb-9457-9a92aa236e0a
+
 
 
 
