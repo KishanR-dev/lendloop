@@ -2,6 +2,9 @@
 
 > **Borrow what you need. Lend what you don't.**
 
+**Live App:** https://lendloop-indol.vercel.app  
+**Demo Video (20s):** [▶ Watch `lendloop-demo.mp4`](docs/lendloop-demo.mp4)
+
 LendLoop is a community tool-lending library built with **Next.js (App Router)**, **TypeScript**, **Clerk**, **Convex**, and **n8n**. It demonstrates strict server-side RBAC, privacy-first data minimization, HMAC-signed webhook automations, and idempotent scheduled reminders.
 
 ---
